@@ -1,0 +1,22 @@
+{
+  "name": "huscarl-inc-public",
+  "version": "1.0.0",
+  "description": "Clean-room TypeScript demo for corporate risk analytics with synthetic actuarial-style data.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build && node scripts/copy-static.mjs",
+    "start": "node server.mjs",
+    "test": "npm run build && node tests/risk-engine.test.mjs",
+    "validate": "npm test"
+  },
+  "keywords": [
+    "risk-analytics",
+    "typescript",
+    "synthetic-data",
+    "clean-room"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
